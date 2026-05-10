@@ -1131,11 +1131,6 @@ video {
   background-color: rgb(229 231 235 / var(--tw-bg-opacity));
 }
 
-.bg-gray-800 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(31 41 55 / var(--tw-bg-opacity));
-}
-
 .bg-green-100 {
   --tw-bg-opacity: 1;
   background-color: rgb(220 252 231 / var(--tw-bg-opacity));
@@ -1203,6 +1198,18 @@ video {
   background-image: linear-gradient(to top right, var(--tw-gradient-stops));
 }
 
+.from-purple-300 {
+  --tw-gradient-from: #d8b4fe var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(216 180 254 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.from-purple-400 {
+  --tw-gradient-from: #c084fc var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(192 132 252 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
 .from-purple-500 {
   --tw-gradient-from: #a855f7 var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(168 85 247 / 0) var(--tw-gradient-to-position);
@@ -1221,20 +1228,12 @@ video {
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 
-.from-purple-400 {
-  --tw-gradient-from: #c084fc var(--tw-gradient-from-position);
-  --tw-gradient-to: rgb(192 132 252 / 0) var(--tw-gradient-to-position);
-  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
-}
-
-.from-purple-300 {
-  --tw-gradient-from: #d8b4fe var(--tw-gradient-from-position);
-  --tw-gradient-to: rgb(216 180 254 / 0) var(--tw-gradient-to-position);
-  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
-}
-
 .to-purple-100 {
   --tw-gradient-to: #f3e8ff var(--tw-gradient-to-position);
+}
+
+.to-purple-200 {
+  --tw-gradient-to: #e9d5ff var(--tw-gradient-to-position);
 }
 
 .to-purple-300 {
@@ -1247,10 +1246,6 @@ video {
 
 .to-white {
   --tw-gradient-to: #fff var(--tw-gradient-to-position);
-}
-
-.to-purple-200 {
-  --tw-gradient-to: #e9d5ff var(--tw-gradient-to-position);
 }
 
 .object-contain {
@@ -1744,6 +1739,16 @@ body::-webkit-scrollbar {
   inset: 0px;
 }
 
+.before\:bg-\[conic-gradient\(from_0deg\2c _\#9333ea\2c _\#cc00ff30\2c _\#9333ea\)\]::before {
+  content: var(--tw-content);
+  background-image: conic-gradient(from 0deg, #9333ea, #cc00ff30, #9333ea);
+}
+
+.before\:bg-\[conic-gradient\(from_0deg\2c _\#a855f7\2c _\#a855f730\2c _\#a855f7\)\]::before {
+  content: var(--tw-content);
+  background-image: conic-gradient(from 0deg, #a855f7, #a855f730, #a855f7);
+}
+
 .before\:bg-\[conic-gradient\(from_0deg\2c _\#cc00ff\2c _\#cc00ff30\2c _\#cc00ff\)\]::before {
   content: var(--tw-content);
   background-image: conic-gradient(from 0deg, #cc00ff, #cc00ff30, #cc00ff);
@@ -1752,71 +1757,6 @@ body::-webkit-scrollbar {
 .before\:bg-\[conic-gradient\(from_0deg\2c _\#fff\2c _\#6e028a30\2c _\#fff\)\]::before {
   content: var(--tw-content);
   background-image: conic-gradient(from 0deg, #fff, #6e028a30, #fff);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#d3b4d330\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #d3b4d330, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#6e028a30\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #6e028a30, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#d3b4d3\2c _\#6e028a30\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #d3b4d3, #6e028a30, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#d3b4d3\2c _\#d3b4d330\2c _\#d3b4d3\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #d3b4d3, #d3b4d330, #d3b4d3);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#a855f7\2c _\#cc00ff30\2c _\#a855f7\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #a855f7, #cc00ff30, #a855f7);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#da855f730\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #da855f730, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#a855f730\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #a855f730, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#ffffff30\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #ffffff30, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#a855f7\2c _\#a855f730\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #a855f7, #a855f730, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#cc00ff30\2c _\#a855f7\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #cc00ff30, #a855f7);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#6e028a\2c _\#cc00ff30\2c _\#6e028a\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #6e028a, #cc00ff30, #6e028a);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#a855f7\2c _\#a855f730\2c _\#a855f7\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #a855f7, #a855f730, #a855f7);
-}
-
-.before\:bg-\[conic-gradient\(from_0deg\2c _\#9333ea\2c _\#cc00ff30\2c _\#9333ea\)\]::before {
-  content: var(--tw-content);
-  background-image: conic-gradient(from 0deg, #9333ea, #cc00ff30, #9333ea);
 }
 
 .before\:content-\[\'\'\]::before {
