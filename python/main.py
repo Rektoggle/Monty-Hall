@@ -1,99 +1,86 @@
 import random
 
-print("=== PROBLEMA DE MONTY HALL ===")
-print()
 
 
-puertas = [1, 2, 3]
-
-puerta_ganadora = random.choice(puertas)
-
-eleccion_jugador = int(input("Elige una puerta (1, 2 o 3): "))
-
-print()
-print("Has elegido la puerta", eleccion_jugador)
-
-eleccion_inicial = eleccion_jugador
-
-puertas_posibles = []
-
-for puerta in puertas:
-    if puerta != eleccion_jugador and puerta != puerta_ganadora:
-        puertas_posibles.append(puerta)
-
-puerta_abierta = random.choice(puertas_posibles)
-
-print("El presentador abre la puerta", puerta_abierta)
-print("¡Había una cabra!")
-print()
-
-for puerta in puertas:
-    if puerta != eleccion_jugador and puerta != puerta_abierta:
-        nueva_puerta = puerta
-
-cambiar = input(f"¿Quieres cambiar a la puerta {nueva_puerta}? (si/no): ")
-
-if cambiar.lower() == "si":
-    eleccion_jugador = nueva_puerta
-    print("Has cambiado de puerta.")
-else:
-    print("Te quedaste con tu puerta original.")
-
-print()
-
-if eleccion_inicial == puerta_ganadora:
-    print("¡Tu elección inicial ya era la correcta!")
-else:
-    print("Tu elección inicial era incorrecta.")
-    print("La mejor opción era cambiar.")
-
-print()
-
-print("La puerta ganadora era la", puerta_ganadora)
-
-if eleccion_jugador == puerta_ganadora:
-    print("¡GANASTE EL COCHE!")
-else:
-    print("Perdiste. Había una cabra.")
-
-print()
-print("=== SIMULACIÓN AUTOMÁTICA ===")
-
-numero_simulaciones = int(input("¿Cuántas simulaciones quieres ejecutar?: "))
-
-elecciones_correctas_iniciales = 0
-cambiar_era_correcto = 0
-
-for i in range(numero_simulaciones):
+def juego_interactivo():
+    print("\nMonty Hall juego hecho en python \n")
 
     puertas = [1, 2, 3]
+    ganadora = random.choice(puertas)
 
-    puerta_ganadora = random.choice(puertas)
+    eleccion = int(input("Elige una puerta (1, 2 o 3): "))
 
-    eleccion_jugador = random.choice(puertas)
+    print(f"\nHas elegido la puerta {eleccion}, ni tan mal eh, veamos que pasa")
 
-    if eleccion_jugador == puerta_ganadora:
-        elecciones_correctas_iniciales += 1
 
+    abiertas = [p for p in puertas if p != eleccion and p != ganadora]
+    abierta = random.choice(abiertas)
+
+    print(f"Abrire la puerta {abierta}, oh vaya habia una cabra, pero ya lo sabia\n")
+
+    restante = [p for p in puertas if p != eleccion and p != abierta][0]
+
+    cambiar = input(f"¿Quieres cambiar a la puerta {restante}? (si/no): ").lower()
+
+    if cambiar == "si":
+        eleccion_final = restante
+        print("Has cambiado de puerta.\n")
     else:
-        cambiar_era_correcto += 1
+        eleccion_final = eleccion
+        print("Te quedas con tu elección.\n")
 
-print()
-print("=== RESULTADOS ===")
-print("Número total de simulaciones:", numero_simulaciones)
-print()
+    print(f"La puerta ganadora era la {ganadora}")
 
-print("Veces que la elección inicial fue correcta:",
-      elecciones_correctas_iniciales)
+    if eleccion_final == ganadora:
+        print("Ganaste el coche, muy bien. Fue suerte?")
+    else:
+        print("JAJAJAJAJ, perdiste, no debiste hacer eso, o si? Caiste el la menor posibilidad?")
 
-print("Veces que cambiar era la mejor opción:",
-      cambiar_era_correcto)
+    return eleccion_final == ganadora  
 
-print()
 
-# Porcentajes
-porcentaje_quedarse = (elecciones_correctas_iniciales / numero_simulaciones) * 100
-porcentaje_cambiar = (cambiar_era_correcto / numero_simulaciones) * 100
 
-print(f"Probabilidad de ganar quedándose: {porcentaje_quedarse:.2f}%")
-print(f"Probabilidad de ganar cambiando: {porcentaje_cambiar:.2f}%")
+
+def simulacion_montyhall(n=1000):
+    print("\nQuieres ver una simulacion de 1000 intentos? Asi ves estadisticamente que es mejor cambiar\n")
+
+    ganar_quedandose = 0
+    ganar_cambiando = 0
+
+    for _ in range(n):
+
+        puertas = [1, 2, 3]
+        ganadora = random.choice(puertas)
+        eleccion = random.choice(puertas)
+
+        abiertas = [p for p in puertas if p != eleccion and p != ganadora]
+        abierta = random.choice(abiertas)
+
+        restante = [p for p in puertas if p != eleccion and p != abierta][0]
+
+
+        if eleccion == ganadora:
+            ganar_quedandose += 1
+
+        if restante == ganadora:
+            ganar_cambiando += 1
+
+    print(f"Simulaciones: {n}\n")
+
+    print("📊 QUEDÁNDOSE:")
+    print(f"  Ganó: {ganar_quedandose}")
+    print(f"  %: {ganar_quedandose / n * 100:.2f}%\n")
+
+    print("📊 CAMBIANDO:")
+    print(f"  Ganó: {ganar_cambiando}")
+    print(f"  %: {ganar_cambiando / n * 100:.2f}%\n")
+
+    print("📌 Conclusión:")
+    print("Cambiar gana aproximadamente el doble de veces, asi o mas claro? No mentira.")
+
+
+juego_interactivo()
+
+input("\nPulsa ENTER para ver la simulación estadística...")
+
+simulacion_montyhall(1000)
