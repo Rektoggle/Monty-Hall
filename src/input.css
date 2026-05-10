@@ -115,3 +115,43 @@ body::-webkit-scrollbar {
 * {
     font-family: 'Poppins', sans-serif;
 }
+
+
+.step-bg-default {
+    background:
+        radial-gradient(circle,
+            rgba(255, 255, 255, 1) 5%,
+            rgba(255, 255, 255, 1) 12%,
+            rgb(126, 7, 238) 100%);
+
+}
+
+.step-bg-green {
+    background:
+        radial-gradient(circle,
+            rgba(255, 255, 255, 1) 5%,
+            rgba(255, 255, 255, 1) 15%,
+            rgb(17, 224, 93) 100%);
+}
+
+.step-bg-blue {
+    background:
+        radial-gradient(circle,
+            rgba(255, 255, 255, 1) 5%,
+            rgba(255, 255, 255, 1) 15%,
+            rgb(32, 85, 233) 100%);
+}
+
+.step-bg-math {
+    background:
+        radial-gradient(circle,
+            rgba(255, 255, 255, 1) 5%,
+            rgba(255, 255, 255, 1) 12%,
+            rgb(126, 7, 238) 100%);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}

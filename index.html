@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Monty Hall</title>
     <link rel="stylesheet" href="./dist/output.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/7690/7690802.png" type="image/png">
 </head>
 
 <body class="overflow-x-hidden">
@@ -22,13 +23,13 @@
                 <a href="/" class="hover:text-purple-500 transition">
                     Home
                 </a>
-                <a href="/products" class="hover:text-purple-500 transition">
+                <a href="#ejemplosruta" class="hover:text-purple-500 transition">
                     Ejemplos
                 </a>
-                <a href="/stories" class="hover:text-purple-500 transition">
+                <a href="#videosruta" class="hover:text-purple-500 transition">
                     Videos
                 </a>
-                <a href="/pricing" class="hover:text-purple-500 transition">
+                <a href="#juegoruta" class="hover:text-purple-500 transition">
                     Juego
                 </a>
             </div>
@@ -75,7 +76,7 @@
         <div
             class="relative flex flex-col items-center justify-center text-sm px-4 md:px-16 lg:px-24 xl:px-32 bg-black text-white">
             <div class="absolute top-28 -z-1 left-1/4 size-72 bg-purple-600 blur-[300px]"></div>
-            <a href="https://prebuiltui.com"
+            <a href="./index.html"
                 class="group flex items-center gap-2 rounded-full p-1 pr-3 mt-44 text-purple-100 bg-purple-200/15">
                 <span class="bg-purple-800 text-white text-xs px-3.5 py-1 rounded-full">
                     Monty Hall
@@ -97,9 +98,11 @@
             <p class="text-base text-center text-slate-200 max-w-lg mt-6">
                 Ejemplos didácticos, videos recomendados y un pequeño juego para entender.</p>
             <div class="flex items-center gap-4 mt-8">
-                <button class="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-7 h-11">
-                    Ir a la explicación
-                </button>
+                <a href="#ejemplosruta">
+                    <button class="bg-purple-600 hover:bg-purple-700 text-white rounded-full px-7 h-11">
+                        Ir a la explicación
+                    </button>
+                </a>
                 <button
                     class="flex items-center gap-2 border border-purple-900 hover:bg-purple-950/50 transition rounded-full px-6 h-11">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -108,7 +111,9 @@
                         <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5" />
                         <rect x="2" y="6" width="14" height="12" rx="2" />
                     </svg>
-                    <span>Ver los videos</span>
+                    <a href="#videosruta">
+                        <span>Ver los videos</span>
+                    </a>
                 </button>
             </div>
             <div class="flex flex-wrap justify-center items-center gap-4 md:gap-14 mt-12">
@@ -183,13 +188,13 @@
                     <div class="mt-4 flex gap-4 sm:mt-6"
                         bis_size="{&quot;x&quot;:32,&quot;y&quot;:396,&quot;w&quot;:583,&quot;h&quot;:50,&quot;abs_x&quot;:361,&quot;abs_y&quot;:4491}">
                         <a class="inline-block rounded border border-purple-500 bg-purple-600 px-5 py-3 font-medium text-white shadow-sm transition-colors hover:bg-black"
-                            href="#"
+                            href="#ejemplosruta"
                             bis_size="{&quot;x&quot;:32,&quot;y&quot;:396,&quot;w&quot;:131,&quot;h&quot;:50,&quot;abs_x&quot;:361,&quot;abs_y&quot;:4491}">
                             Ir a la explicación
                         </a>
 
                         <a class="inline-block rounded border border-gray-200 px-5 py-3 font-medium text-gray-700 shadow-sm transition-colors hover:bg-purple-600 hover:text-white dark:border-purple-600 dark:text-gray-200 dark:hover:bg-indigo  -800 dark:hover:text-white"
-                            href="#"
+                            href="#juegoruta"
                             bis_size="{&quot;x&quot;:179,&quot;y&quot;:396,&quot;w&quot;:128,&quot;h&quot;:50,&quot;abs_x&quot;:508,&quot;abs_y&quot;:4491}">
                             Ir al juego
                         </a>
@@ -254,8 +259,7 @@
                         </div>
                         <h3 class='text-xl font-semibold text-white mt-8 text-left'>Nicolas Naresh Hidalgo Caja</h3>
                         <p class='text-sm font-bold text-white/50 mt-2 text-left max-w-2xs mb-4'>Developer, diseñador y
-                            el que
-                            creo el jueguito (Fran si esto no es un 10, me pongo a bailar sevillanas).</p>
+                            creador del juego (javascript y python)</p>
                     </div>
 
                     <div
@@ -276,28 +280,41 @@
                             <img class='w-full h-full object-contain rounded-tr-[70px] rounded-bl-[70px]'
                                 src="./src/images/SAUL.jpg" alt="graph" />
                         </div>
-                        <h3 class='text-xl font-semibold text-white mt-8 text-left'>Saúl lópez</h3>
+                        <h3 class='text-xl font-semibold text-white mt-8 text-left'>Saúl López</h3>
                         <p class='text-sm font-bold text-white/50 mt-2 text-left max-w-2xs mb-4'>Investigación,
                             información y
-                            explicación (pones lo que quieras saul).</p>
+                            explicación .</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="flex justify-center bg-black">
-            <div class="flex justify-center min-w-[90%] border border-purple-600 rounded-3xl py-4 px-4">
-                <div
-                    class="flex w-full h-full py-20 flex-col align-middle gap-5 bg-gradient-to-r from-purple-600 to-white border border-black rounded-3xl">
+        <section id="ejemplosruta" class="flex justify-center bg-black">
+            <div class="flex justify-center min-w-[90%]  py-4 px-4">
+                <div class="flex w-full h-full py-20 flex-col align-middle gap-5 ">
 
                     <section
                         class="grid grid-cols-1 lg:grid-cols-2 place-items-center gap-10 text-gray-600 body-font top-7 ">
 
                         <!-- ================= EJEMPLO 1 ================= -->
-                        <div
-                            class="flex flex-col align-middle px-5 py-24 gap-5 h-[54rem] w-[42rem] backdrop-blur-lg bg-white/10 rounded-3xl">
+                        <div id="ej1-box" class="
+                            px-5
+                            py-24
+                            flex
+                            flex-col
+                            align-middle
+                            gap-5
+                            h-[54rem]
+                            w-[42rem]
+                            backdrop-blur-lg
+                            rounded-3xl
+                            transition-all
+                            duration-700
+                            shadow-2xl
 
-                            <H1 class=" flex justify-center text-3xl font-bold text-purple">
+                            step-bg-default
+                            ">
+                            <H1 class=" flex justify-center text-3xl text-white  font-bold">
                                 Ejemplo de
                                 Reducción
                                 ao
@@ -346,7 +363,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0020.jpg">
+                        rounded-xl" src="./src/images/paso1.png">
                                 </div>
 
                                 <div class="text-center">
@@ -371,7 +388,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0022.jpg">
+                        rounded-xl" src="./src/images/paso2.png">
                                 </div>
 
                                 <div class="text-center">
@@ -395,7 +412,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0021.jpg">
+                        rounded-xl" src="./src/images/paso3.png">
                                 </div>
 
 
@@ -425,16 +442,29 @@
                         </div>
 
                         <!-- ================= EJEMPLO 2 ================= -->
-                        <div
-                            class=" px-5 py-24 flex flex-col align-middle gap-5 h-[54rem] w-[42rem] backdrop-blur-lg bg-purple-600/20 rounded-3xl">
+                        <div id="ej2-box" class="step-bg-default
+                                px-5
+                                py-24
+                                flex
+                                flex-col
+                                align-middle
+                                gap-5
+                                h-[54rem]
+                                w-[42rem]
+                                backdrop-blur-lg
+                                rounded-3xl
+                                transition-all
+                                duration-700
 
-                            <H1 class="flex justify-center text-3xl font-bold text-dark:gray-900">
+                                bg-purple-600/20
+                                ">
+                            <H1 class="flex justify-center text-3xl font-bold text-white">
                                 Ejemplo Análise detallado
                                 de los casos
                             </H1>
 
                             <!-- BOTONES -->
-                            <div class="flex mx-auto flex-wrap">
+                            <div class=" flex mx-auto flex-wrap">
 
                                 <button id="ej2-step1" onclick="cambiarStep('ej2',1,4)" class="step-activo sm:px-6 py-3 
                     border-b-4 rounded-tl-xl
@@ -481,7 +511,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0021.jpg">
+                        rounded-xl" src="./src/images/caso1.png">
                                 </div>
 
                                 <div class="text-center">
@@ -508,7 +538,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0021.jpg">
+                        rounded-xl" src="./src/images/caso2.png">
                                 </div>
 
                                 <div class="text-center">
@@ -534,7 +564,7 @@
 
                                     <img class="
                         w-full h-full object-cover
-                        rounded-xl" src="./src/images/IMG-20260509-WA0021.jpg">
+                        rounded-xl" src="./src/images/caso3.png">
                                 </div>
 
                                 <div class="text-center">
@@ -589,7 +619,10 @@
 
             function cambiarStep(prefijo, step, totalSteps) {
 
-                // RESET TODOS LOS BOTONES Y CONTENIDOS
+                // =========================
+                // RESET BOTONES Y CONTENIDO
+                // =========================
+
                 for (let i = 1; i <= totalSteps; i++) {
 
                     const boton = document.getElementById(`${prefijo}-step${i}`)
@@ -601,38 +634,86 @@
                     contenido.classList.add("hidden")
                 }
 
-                // ACTIVAR BOTÓN ACTUAL
-                const botonActivo = document.getElementById(`${prefijo}-step${step}`)
+                // =========================
+                // ACTIVAR BOTÓN
+                // =========================
+
+                const botonActivo =
+                    document.getElementById(`${prefijo}-step${step}`)
+
                 botonActivo.classList.remove("step-inactivo")
                 botonActivo.classList.add("step-activo")
 
+                // =========================
                 // MOSTRAR CONTENIDO
+                // =========================
+
                 document
                     .getElementById(`${prefijo}-contenido${step}`)
                     .classList.remove("hidden")
+
+
+                // =========================
+                // CAMBIO DE FONDO GENÉRICO
+                // =========================
+
+                const box = document.getElementById(`${prefijo}-box`)
+
+                // reset
+                box.classList.remove(
+                    "step-bg-default",
+                    "step-bg-green",
+                    "step-bg-blue",
+                    "step-bg-math"
+                )
+
+                // aplicar color
+                if (step === 1) {
+
+                    box.classList.add("step-bg-default")
+
+                }
+
+                else if (step === 2) {
+
+                    box.classList.add("step-bg-green")
+
+                }
+
+                else if (step === 3) {
+
+                    box.classList.add("step-bg-blue")
+
+                }
+
+                else {
+
+                    box.classList.add("step-bg-math")
+
+                }
 
             }
 
         </script>
 
 
-        <section class="text-gray-600 body-font w-full flex flex-col align-middle gap-16 py-24 bg-black">
-
-            <div class="bg-purple-600 w-1/2 rounded-r-3xl">
-                <h1 class="text-white text-3xl font-bold text-center py-6">
-                    Explicaciones con vídeos de Youtube
-                </h1>
-            </div>
+        <section id="videosruta"
+            class="text-gray-600 body-font w-full flex flex-col align-middle gap-16 pt-24 pb-24 bg-black">
 
             <div class="container mx-auto">
 
                 <div class="grid grid-cols-2 gap-16 text-center">
 
                     <!-- CARD 1 -->
-                    <div
-                        class="group rounded-2xl bg-purple-600 transition-all duration-500 hover:bg-[radial-gradient(circle,_#9333ea_10%,_#9333ea_10%,_rgba(255,255,255,0.25)_100%)]">
-
-                        <a href="https://www.youtube.com/watch?v=1BpTBzDQuRE&t=635s" target="_blank" class="block">
+                    <div class="
+                        group
+                        rounded-2xl
+                        bg-gradient-to-b from-white to-purple-600
+                        transition-all duration-500
+                        hover:shadow-[0_0_40px_rgba(168,85,247,0.8)]
+                        hover:shadow-purple-400/80
+                        hover:-translate-y-2
+                        "> <a href="https://www.youtube.com/watch?v=1BpTBzDQuRE&t=635s" target="_blank" class="block">
 
                             <div class="rounded-t-xl overflow-hidden aspect-video transition-colors">
 
@@ -657,9 +738,15 @@
                     <!-- CARD 2 -->
 
 
-                    <div
-                        class="group rounded-2xl bg-purple-600 transition-all duration-500 hover:bg-[radial-gradient(circle,_#9333ea_0%,_#9333ea_40%,_rgba(255,255,255,0.25)_100%)]">
-
+                    <div class="
+                        group
+                        rounded-2xl
+                        bg-gradient-to-b from-white to-purple-600
+                        transition-all duration-500
+                        hover:shadow-[0_0_40px_rgba(168,85,247,0.8)]
+                        hover:shadow-purple-400/80
+                        hover:-translate-y-2
+                        ">
                         <a href="https://www.youtube.com/watch?v=mqLBFkzz5u8&t=12s" target="_blank" class="block">
 
                             <div
@@ -689,7 +776,7 @@
 
         </section>
 
-        <section class="text-gray-600 bg-black body-font overflow-x-hidden min-h-[43rem]">
+        <section id="juegoruta" class="text-gray-600 pt-24 pb-24 bg-black body-font overflow-x-hidden min-h-[43rem]">
 
             <div
                 class="container px-5 py-24 mx-auto flex flex-wrap bg-gradient-to-r from-purple-800 to-purple-100 border-4  rounded-[80px]">
@@ -1152,6 +1239,51 @@
             }
 
         </script>
+
+        <section class="flex flex-col md:flex-row items-center justify-center gap-10 max-md:px-4 py-24 bg-black">
+            <div class="relative shadow-2xl shadow-purple-600/40 rounded-2xl overflow-hidden shrink-0">
+                <img class="max-w-md w-full object-cover rounded-2xl" src="./src/images/lapiton.png" alt="">
+                <div class="flex items-center gap-1 max-w-72 absolute bottom-8 left-8 bg-white p-4 rounded-xl">
+                    <div class="flex -space-x-4 shrink-0">
+                        <img src="src/images/python_logo_icon_168886.webp" alt="image"
+                            class="size-9 rounded-full border-[3px] border-white hover:-translate-y-1 transition z-1">
+                        <img src="src/images/html.jpg" alt="image"
+                            class="size-9 rounded-full border-[3px] border-white hover:-translate-y-1 transition z-[2]">
+                        <img src="src/images/css.jpg" alt="image"
+                            class="size-9 rounded-full border-[3px] border-white hover:-translate-y-1 transition z-[3]">
+                        <img src="src/images/js.jpg" alt="image"
+                            class="size-9 rounded-full border-[3px] border-white hover:-translate-y-1 transition z-[3]">
+
+                    </div>
+                    <p class="text-sm font-medium text-slate-800">Lenguajes de programación usados</p>
+                </div>
+            </div>
+            <div class="text-sm text-slate-600 max-w-lg">
+                <h1 class="text-xl uppercase font-semibold text-white">Que use?
+                </h1>
+                <div class="w-24 h-[3px] rounded-full bg-gradient-to-r from-purple-600 to-[#DDD9FF]"></div>
+                <p class=" text-white mt-8">La página está construida con HTML, CSS y JavaScript. Lenguajes de
+                    programación que
+                    conozco y por lo tanto he podido desarrollar la página.</p>
+                <p class=" text-white mt-4">Aunque Python haya sido usado, no ha sido empleado en la página, sino en el
+                    juego beta
+                    en el que se baso esta página web.</p>
+                <p class=" text-white mt-4">El juego es una implementación del problema de Monty Hall en el lenguaje de
+                    programación
+                    Python. Sin embargo, el de la página web fue desarrollado en JavaScript.</p>
+                <a href="#"
+                    class="flex items-center w-max gap-2 mt-8 hover:-translate-y-0.5 transition bg-gradient-to-r from-purple-600 to-[#9e45f1] py-3 px-8 rounded-full text-white">
+                    <span>Hecha un vistazo al juego de python</span>
+                    <svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M12.53 6.53a.75.75 0 0 0 0-1.06L7.757.697a.75.75 0 1 0-1.06 1.06L10.939 6l-4.242 4.243a.75.75 0 0 0 1.06 1.06zM0 6v.75h12v-1.5H0z"
+                            fill="#fff" />
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+
 
     </main>
 
